@@ -29,6 +29,16 @@ flowchart TD
 4. Above ₹2,000 replace the first ID with a second single-use ID and ask again. Final placement stores an order and clears the cart and confirmation in the same transaction. A replay cannot create another order.
 5. Derive status from elapsed time on every read. Each stage lasts 30 seconds until delivery at 120 seconds. Cancellation is allowed only before preparation. SSE refreshes the browser on a two-second check when state changes.
 
+## Design trade-offs
+
+| Decision | Benefit | Cost |
+| --- | --- | --- |
+| Store checkout and orders in one user document | One revision-checked MongoDB write consumes a preview and records an order. | Conflicting edits require a refresh. Growing order histories need archival. |
+| Cache the supplied catalogue on startup | Fast lookups with predictable IDs. | Reload the service after catalogue updates. |
+| Send chat actions through a loopback MCP client | External and web clients exercise the same tool checks. | Extra HTTP calls add latency. |
+| Use a rule-based fallback | Common requests still work during model outages. | Unusual wording and substitutions may fail. |
+| Derive delivery stages from time | Restarts preserve simulated progress. | The fixed timeline does not represent real courier movement. |
+
 ## Design limits
 
 Direct MCP clients must communicate additional natural-language constraints in tool arguments. Unspecified user preferences cannot be inferred server-side. Declare persistent allergies and diet in the profile. A model cannot see a restaurant description through these tools. The UI uses text nodes for dynamic content. Checkout IDs are bearer capabilities tied to account state. A remote assistant must independently present the preview and get consent. Use a single server process for conversational turn serialization.
