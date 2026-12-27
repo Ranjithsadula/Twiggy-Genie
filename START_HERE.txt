@@ -1,0 +1,37 @@
+TWIGGY GENIE | FINAL | MongoDB + Colour UI
+
+1. Old project terminal lo Ctrl+C press chesi stop cheyyi. Old folder safe ga unchu.
+2. ZIP ni separate folder lo Extract All cheyyi. Python 3.11 x64 already unte chaalu.
+   MongoDB already running unte next step. Lekapothe MongoDB Community Server Windows MSI install cheyyi.
+   https://www.mongodb.com/try/download/community
+   Setup lo Install MongoD as a Service select cheyyi. Compass optional.
+   MongoDB install cheyyakunda demo kosam START_DEMO.bat open cheyyi.
+   Demo SQLite separate ga save avutundi. MongoDB ki automatic transfer undadu.
+3. MongoDB kosam START.bat double click cheyyi. First install ki internet kavali.
+   Terminal close cheyyaku. Chrome lo http://127.0.0.1:8000 open cheyyi.
+   Old localhost:5173 tab vaddu. New version lo frontend already build ayyindi.
+4. Try a guest session click cheyyi, leda Build my food profile click chesi register cheyyi.
+5. Profile > Diet > nonveg > Approve and save. Explore lo non-veg options vastayi.
+   Mixed menu kavali ante Show all click cheyyi.
+6. Full menu > Add. Cart lo +, minus, 2x, 3x, Remove use cheyyi.
+   2x ante total 2 portions. 3x ante total 3 portions. Chat lo double it / triple it kuda try cheyyi.
+   Rs 228 x 3 = Rs 684. Rs 500 limit unte block avutundi. Profile lo budget change chesi save chesi retry cheyyi.
+   Chat lo nuvvu separate budget specify chesthe adi kuda apply avutundi.
+   Aa limit marchalante Clear cart chesi new request start cheyyi.
+7. Profile lo address edit chesi save chesthe cart address marutundi. Already placed order address fixed.
+   New diet, city, budget ki match avvani items remove avutayi. Mallee review cheyyali.
+8. Review order > Confirm. Live status prati 30 seconds ki marutundi. Around 2 minutes lo DELIVERED.
+   App simulated orders maatrame create chestundi.
+9. Server stop ki Ctrl+C. Restart ayyaka login adigithe malli sign in cheyyi.
+   Guest sessions temporary. MongoDB local database name twiggy_genie. First setup lo .env automatic ga create avutundi.
+   Previous database, passwords, API keys ee package lo levu.
+
+If localhost:8000 is already in use, stop the old server before retrying.
+If the terminal shows an installation error, read README.md for manual startup.
+Use only mock delivery details. Keep secrets in .env outside version control.
+
+10. http://127.0.0.1:8000/health lo storage mongodb, restaurants 120, dishes 3000 check cheyyi.
+11. Gemini kavali ante .env file lo GEMINI_API_KEY set chesi restart cheyyi.
+    Atlas kavali ante MONGODB_URI lo Atlas driver URL save cheyyi.
+    URI, password, .env evariki pampaku. Local MongoDB ki Atlas account avasaram ledu.
+    Old SQLite accounts migrate avvavu. New account create cheyyi.

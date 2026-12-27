@@ -1,0 +1,12 @@
+fastapi==0.141.1
+mcp==1.29.0
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.11
+uvicorn==0.52.1
+httpx==0.28.1
+python-dotenv==1.2.2
+pydantic==2.13.4
+PyJWT==2.13.0
+pytest>=8,<10
+pymongo==4.20.3
+dnspython==2.9.2

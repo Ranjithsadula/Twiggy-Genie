@@ -1,0 +1,10 @@
+- [x] Inspect v1 and compare with previous archive
+- [x] Upgrade auth, profile, migrations
+- [x] Review guardrails and confirmation
+- [x] Test MCP transport
+- [x] Implement optional Gemini planner
+- [x] Replace web client
+- [x] Test and evaluate
+- [x] Document deployment
+- [ ] Validate live Gemini, Atlas, Windows, GitHub and cloud deployment
+- [ ] Improve unavailable-item handling and add production abuse controls
